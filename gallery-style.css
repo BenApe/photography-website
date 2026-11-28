@@ -109,7 +109,6 @@ body {
 
 .modal-content {
     position: relative;
-    width: 90%;
     height: auto;
     max-height: 90%;
     max-width:max-content;
