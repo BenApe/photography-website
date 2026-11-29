@@ -110,11 +110,9 @@ body {
 .modal-content {
     position: relative;
     margin: auto;
-    display: block;
-    max-width: -moz-max-content;
-    max-width: max-content;
+    width: auto;
     max-height: 90%;
-    border-radius: 10px;
+    object-fit: contain;
     overflow: hidden;
     animation: zoomIn 0.5s;
 }
