@@ -111,10 +111,9 @@ body {
     position: relative;
     margin: auto;
     display: block;
-    width: 700px;
-    height: auto;
     max-width: max-content;
     max-height: 700px;
+    aspect-ratio: initial;
     border-radius: 10px;
     overflow: hidden;
     animation: zoomIn 0.5s;
